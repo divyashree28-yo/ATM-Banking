@@ -1,0 +1,16 @@
+
+# Compiled Java files
+out/
+*.class
+
+# Account data (contains PINs)
+data/accounts.txt
+
+# Transaction records
+transactions/*.txt
+
+# VS Code settings
+.vscode/
+
+# Backup files
+*backup*
